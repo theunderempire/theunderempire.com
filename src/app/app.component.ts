@@ -1,10 +1,22 @@
 import { Component } from '@angular/core';
+import {HomepageLink} from './homepage-link';
 
 @Component({
-  selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.scss']
+    selector: 'app-root',
+    templateUrl: './app.component.html',
+    styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'app';
+    links: Object;
+
+    constructor() {
+        this.links = [
+            new HomepageLink('Into the Nest', '/intothenest', 'nest.png'),
+            new HomepageLink('Square Plotter', '/square-plotter', 'plotter.png'),
+            new HomepageLink('Blog App', '/blogtest', 'blog.png'),
+            new HomepageLink('RSS Headline Generator', '/rssgenerator', 'rss.png'),
+            new HomepageLink('Twilight Struggle', '/twilight_struggle', 'ts.png'),
+            new HomepageLink('Food of the Gods', '/foodofthegods', 'foodofthegods.png'),
+        ];
+    }
 }

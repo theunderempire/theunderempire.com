@@ -1,3 +1,35 @@
 #projects {
+  align-items: flex-start;
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 500px;
+  width: 100%;
+
+  p {
+    margin: 0 10px 10px;
+    text-align: center;
+    width: 125px;
+
+    a {
+      border: 2px solid #333;
+      display: block;
+      height: 140px;
+      padding: 5px;
+      
+      &:hover {
+        border-color: #00FF00;
+      }
+    }
+    
+    img {
+      display: inline-block;
+    }
+
+    span {
+      display: block;
+      margin: 10px 0 0;
+    }
+  }
 }
