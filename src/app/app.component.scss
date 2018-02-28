@@ -1,21 +1,33 @@
 #projects {
   align-items: flex-start;
+  background: #000;
+  border: 5px solid grey;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   margin: 0 auto;
   max-width: 500px;
+  padding: 20px;
   width: 100%;
 
+  h1 {
+    color: #00FF00;
+    font-family: 'Krona One', sans-serif;
+    font-size: 19px;
+    padding-bottom: 20px;
+    text-align: center;
+    width: 100%;
+  }
+
   p {
-    margin: 0 10px 10px;
+    margin: 0 5px 10px;
     text-align: center;
     width: 125px;
 
     a {
-      border: 2px solid #333;
+      border: 2px solid #000000;
       display: block;
-      height: 140px;
+      height: 170px;
       padding: 5px;
       
       &:hover {
