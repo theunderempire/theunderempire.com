@@ -1,14 +1,18 @@
 #projects {
-  align-items: flex-start;
+
   background: #000;
   border: 6px double grey;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
   margin: 0 auto;
   max-width: 600px;
   padding: 20px;
   width: 100%;
+
+  #links {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    align-items: flex-start;
+    justify-content: center;
+  }
 
   h1 {
     color: #00FF00;

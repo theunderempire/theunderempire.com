@@ -1,11 +1,13 @@
 <div id="projects">
   <h1>THEUNDEREMPIRE.COM</h1>
 
-  <p *ngFor="let link of links">
+  <div id="links">
+    <p *ngFor="let link of links">
 
-    <a href="{{link.link}}">
-      <img [src]="link.image" alt="{{link.text}}">
-      <span>{{link.text}}</span>
-    </a>
-  </p>
+      <a href="{{link.link}}">
+        <img [src]="link.image" alt="{{link.text}}">
+        <span>{{link.text}}</span>
+      </a>
+    </p>
+  </div>
 </div>
