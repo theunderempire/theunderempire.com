@@ -3,14 +3,18 @@
 }
 
 body {
-    align-content: center;
+    align-items: flex-start;
     background: #000;
     display: flex;
-    flex-direction: column;
     font-family: 'Oswald', sans-serif;
     height: 95vh;
     justify-content: center;
+    margin: 10px auto;
     width: 95vw;
+
+    @media only screen and (min-width: 610px) {
+        align-items: center;
+    }
 }
 
 a,
