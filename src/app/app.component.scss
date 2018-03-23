@@ -36,9 +36,10 @@ $green: #99c794;
       padding: 5px;
       
       &:hover {
-        animation: pulse 1s infinite ;
-        animation-direction: alternate;
-        animation-timing-function: ease;
+        color: #f99157;
+        //animation: pulse 1s infinite ;
+        //animation-direction: alternate;
+        //animation-timing-function: ease;
       }
     }
     

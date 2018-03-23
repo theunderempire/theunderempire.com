@@ -1,10 +1,11 @@
 $numGroups: 20;
+$starSize: 3px;
 
 .star {
   background: #FFF;
-  height: 5px;
+  height: $starSize;
   position: absolute;
-  width: 5px;
+  width: $starSize;
   opacity: 1;
   animation-name: starTwinkle;
   animation-direction: alternate;
