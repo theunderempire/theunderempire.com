@@ -8,10 +8,7 @@ import {Star} from '../star';
     styleUrls: ['./stars.component.scss']
 })
 export class StarsComponent implements OnInit {
-    numStars = 200;
-    screenWidth = '100vw';
-    screenHeight = '100vh';
-
+    numStars = 300;
     stars: Star[];
 
     static getRandNumberBetween(min: number, max: number) {
@@ -33,7 +30,7 @@ export class StarsComponent implements OnInit {
             newStar = new Star(new Location(
                 StarsComponent.getRandNumberBetween(0, 100),
                 StarsComponent.getRandNumberBetween(0, 100)
-            ));
+            ), i % 10);
 
             this.stars.push(newStar);
         }

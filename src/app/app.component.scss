@@ -1,11 +1,13 @@
+$green: #99c794;
+
 #projects {
-  background: #000;
-  border: 6px double grey;
+  background: rgba(33, 33, 33, .75);
   margin: 0 auto;
   max-width: 600px;
   padding: 20px;
   position: relative;
   width: 100%;
+  z-index: 1;
 
   #links {
     display: flex;
@@ -15,7 +17,7 @@
   }
 
   h1 {
-    color: #00FF00;
+    color: $green;
     font-family: 'Krona One', sans-serif;
     font-size: 19px;
     padding-bottom: 20px;
@@ -29,13 +31,12 @@
     width: 125px;
 
     a {
-      border: 2px solid #000000;
       display: block;
       height: 170px;
       padding: 5px;
       
       &:hover {
-        animation: greenPulse 1s infinite ;
+        animation: pulse 1s infinite ;
         animation-direction: alternate;
         animation-timing-function: ease;
       }
@@ -52,7 +53,7 @@
   }
 }
 
-@keyframes greenPulse {
-  from {border-color: rgba(0,255,0,0.1)}
-  to {border-color: rgba(0,255,0,1)}
+@keyframes pulse {
+  from {color: #fac863}
+  to {color: #f99157}
 }
