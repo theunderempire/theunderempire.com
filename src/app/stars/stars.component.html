@@ -1,0 +1,10 @@
+<div class="stars">
+  <div
+          class="star"
+          *ngFor="let star of stars"
+          [ngStyle]="{
+          'left': star.location.x + '%',
+          'top': star.location.y + '%',
+          'background': star.color
+        }"></div>
+</div>

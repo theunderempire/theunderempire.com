@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    align-content: center;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Oswald', sans-serif;
+    height: 95vh;
+    justify-content: center;
+    width: 95vw;
+}
+
+a,
+a:link,
+a:visited,
+a:hover,
+a:active {
+    color: #fcf9a6;
+    text-decoration: none;
+}
+
+.stars {
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 0;
+}
+
+.star {
+    cursor: pointer;
+}

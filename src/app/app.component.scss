@@ -1,10 +1,10 @@
 #projects {
-
   background: #000;
   border: 6px double grey;
   margin: 0 auto;
   max-width: 600px;
   padding: 20px;
+  position: relative;
   width: 100%;
 
   #links {
@@ -35,7 +35,9 @@
       padding: 5px;
       
       &:hover {
-        border-color: #00FF00;
+        animation: greenPulse 1s infinite ;
+        animation-direction: alternate;
+        animation-timing-function: ease;
       }
     }
     
@@ -48,4 +50,9 @@
       margin: 10px 0 0;
     }
   }
+}
+
+@keyframes greenPulse {
+  from {border-color: rgba(0,255,0,0.1)}
+  to {border-color: rgba(0,255,0,1)}
 }
