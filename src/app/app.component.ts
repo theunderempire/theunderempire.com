@@ -16,7 +16,7 @@ export class AppComponent {
             new HomepageLink('RSS Headline Generator', '/rssgenerator', 'rss.png'),
             new HomepageLink('Twilight Struggle', '/twilight_struggle', 'ts.png'),
             new HomepageLink('Food of the Gods', '/foodofthegods', 'foodofthegods.png'),
-            new HomepageLink('Hack/Slash', '/hack-slash', 'foodofthegods.png'),
+            new HomepageLink('Hack/Slash', '/hack-slash', 'hack-slash.png'),
             new HomepageLink('Into the Nest', '/intothenest', 'nest.png'),
             new HomepageLink('Square Plotter', '/square-plotter', 'plotter.png'),
         ];
